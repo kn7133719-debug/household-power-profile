@@ -1,0 +1,13 @@
+{
+  "source_url": "https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption",
+  "download_url": "https://archive.ics.uci.edu/static/public/235/individual+household+electric+power+consumption.zip",
+  "archive_filename": "uci_household_power.zip",
+  "archive_bytes": 20640916,
+  "archive_sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+  "data_filename": "household_power_consumption.txt",
+  "data_bytes": 132960755,
+  "data_sha256": "4259c9d7ece5dbee9ab8d53682baac68d791c864f0f64a52b4043cb3b90894b7",
+  "zip_integrity": "passed",
+  "table_header_check": "passed",
+  "downloaded_utc": "2026-11-29T17:08:53.163142+00:00"
+}
